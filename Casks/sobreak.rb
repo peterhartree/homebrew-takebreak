@@ -1,6 +1,6 @@
 cask "sobreak" do
-  version "1.7.0"
-  sha256 "275d1a73b2267d806de48b43fba3896506df77654e823784d2cca106a5aa6496"
+  version "1.8.0"
+  sha256 "6c90b0bbae4a02d5e43ae8cb6d6a7cd444a26d5730df06754c6bd55d7135cdcd"
 
   url "https://github.com/peterhartree/sobreak/releases/download/v#{version}/SoBreak-#{version}.zip"
   name "So Break"
